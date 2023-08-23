@@ -1,5 +1,3 @@
-# Manually connect an AD User to an Office 365 Mailbox
-
 This is often needed in the following scenarios
 
 - The Office 365 account was previously connected to a different AD account
